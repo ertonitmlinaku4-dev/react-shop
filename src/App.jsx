@@ -1,12 +1,23 @@
 import "./App.css";
+import Input from "./components/Input";
+import Button from "./components/Button";
 
 function App() {
   const onClickEvent = () => {
     console.log("called")
   }
-  return <Button type="button" onClick={onClickEvent}>
+  const onChangeInput = () => {
+    console.log("called")
+  }
+  return ( 
+    <div>
+        
+  <Button type="button" onClick={onClickEvent}>
     <p>Click here</p>
-  </Button>;
+  </Button>
+  <Input type="text value="name" placeholder="name" id="1" onChange={onChangeInput}/>
+</div>
+)
 }
 
 export default App;
