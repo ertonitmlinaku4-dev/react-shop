@@ -1,15 +1,23 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import "./App.css";
+import Input from "./components/Input";
+import Button from "./components/Button";
 
 function App() {
-  const [count, setCount] = useState(0)
-
-  return (
-    
-  )
+  const onClickEvent = () => {
+    console.log("called")
+  }
+  const onChangeInput = () => {
+    console.log("called")
+  }
+  return ( 
+    <div>
+        
+  <Button type="button" onClick={onClickEvent}>
+    <p>Click here</p>
+  </Button>
+  <Input type="text value="name" placeholder="name" id="1" onChange={onChangeInput}/>
+</div>
+)
 }
 
-export default App
+export default App;
