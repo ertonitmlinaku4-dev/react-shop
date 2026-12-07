@@ -7,7 +7,9 @@ function Button({ children, type = "button", onClick }) {
       onClick={onClick}
       className="w-full rounded-lg bg-slate-900 *:
         px-4 py2 text-sm font-semibold text-white hover:bg-slate-700"
-    ></button>
+    >
+      {children}
+    </button>
   );
 }
 
