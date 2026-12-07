@@ -1,4 +1,4 @@
-import React from "react";
+
 
 function Input({ id, placeholder, value, onChange, label, type = "text" }) {
   return (
